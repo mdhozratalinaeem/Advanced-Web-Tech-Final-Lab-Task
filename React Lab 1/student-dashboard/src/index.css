@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;500;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, 'Segoe UI', sans-serif;
+  background-color: #f7f4ef;
+  color: #2b2620;
+  text-align: center;
+}
+
+h3 {
+  margin: 10px 0 4px;
+}
+
+p {
+  margin: 2px 0;
+}
