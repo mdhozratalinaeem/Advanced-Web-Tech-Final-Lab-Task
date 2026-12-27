@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #1c1917;
+  --paper: #f6f4ef;
+  --card-bg: #ffffff;
+  --muted: #78716c;
+  --line: #e7e5e4;
+  --accent: #c2410c;
+  --accent-soft: #ffedd5;
+  --ok: #0f766e;
+  --ok-soft: #ccfbf1;
+  --font-size-sm: 14px;
+  --font-size-lg: 22px;
+  --space-md: 18px;
+  --radius: 14px;
+  --heading-font: Georgia, "Times New Roman", serif;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.myNavbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  background-color: var(--ink);
+}
+
+.myBrand {
+  margin-right: auto;
+  color: white;
+  font-family: var(--heading-font);
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.myBrand span {
+  color: var(--accent);
+}
+
+.myNavLink {
+  padding: 6px 14px;
+  border-radius: 999px;
+  color: #d6d3d1;
+  text-decoration: none;
+}
+
+.myNavLink:hover {
+  color: white;
+}
+
+.myActiveLink {
+  background-color: var(--accent);
+  color: white;
+  font-weight: bold;
+}
+
+.myPage {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.myEyebrow {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.myTitle {
+  font-family: var(--heading-font);
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.15;
+}
+
+.myPanel {
+  background-color: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.myButton {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background-color: var(--ink);
+  color: white;
+  text-decoration: none;
+}
+
+.myButton:hover {
+  background-color: var(--accent);
+}
+
+.myStatAccent {
+  border-left: 8px solid var(--accent);
+}
+
+.myStatOk {
+  border-left: 8px solid var(--ok);
+}
+
+.myStatInk {
+  border-left: 8px solid var(--ink);
+}
+
+.myForm {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.myForm label {
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--muted);
+}
+
+.myForm input,
+.myForm textarea,
+.mySearch {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background-color: white;
+}
+
+.mySearch {
+  flex-grow: 1;
+  max-width: 420px;
+}
+
+.myCheckbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.myChip {
+  padding: 4px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background-color: white;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.myChip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.mySmallButton {
+  flex: 1;
+  padding: 6px 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background-color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.mySmallButton:hover {
+  border-color: var(--ink);
+}
+
+.myDanger {
+  color: #b91c1c;
+}
+
+.myDanger:hover {
+  border-color: #b91c1c;
+}
+
+.myErrorBox {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background-color: #fef2f2;
+  color: #b91c1c;
+}
+
+.mySuccess {
+  margin-top: 12px;
+  color: var(--ok);
+  font-weight: bold;
+}
