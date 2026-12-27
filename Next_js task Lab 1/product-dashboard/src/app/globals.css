@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #1c1917;
+  --paper: #f6f4ef;
+  --card-bg: #ffffff;
+  --muted: #78716c;
+  --line: #e7e5e4;
+  --accent: #c2410c;
+  --accent-soft: #ffedd5;
+  --ok: #0f766e;
+  --ok-soft: #ccfbf1;
+  --font-size-sm: 14px;
+  --font-size-lg: 22px;
+  --space-md: 18px;
+  --radius: 14px;
+  --heading-font: Georgia, "Times New Roman", serif;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.myNavbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  background-color: var(--ink);
+}
+
+.myBrand {
+  margin-right: auto;
+  color: white;
+  font-family: var(--heading-font);
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.myBrand span {
+  color: var(--accent);
+}
+
+.myNavLink {
+  padding: 6px 14px;
+  border-radius: 999px;
+  color: #d6d3d1;
+  text-decoration: none;
+}
+
+.myNavLink:hover {
+  color: white;
+}
+
+.myActiveLink {
+  background-color: var(--accent);
+  color: white;
+  font-weight: bold;
+}
+
+.myPage {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.myEyebrow {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.myTitle {
+  font-family: var(--heading-font);
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.15;
+}
+
+.myPanel {
+  background-color: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.myButton {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background-color: var(--ink);
+  color: white;
+  text-decoration: none;
+}
+
+.myButton:hover {
+  background-color: var(--accent);
+}
+
+.myStatAccent {
+  border-left: 8px solid var(--accent);
+}
+
+.myStatOk {
+  border-left: 8px solid var(--ok);
+}
+
+.myStatInk {
+  border-left: 8px solid var(--ink);
+}
